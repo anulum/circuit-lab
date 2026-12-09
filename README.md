@@ -20,6 +20,7 @@ CIRCUIT-LAB — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/circuit-lab)](https://api.reuse.software/info/github.com/anulum/circuit-lab)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17584/badge)](https://www.bestpractices.dev/projects/17584)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24984154.svg)](https://doi.org/10.5281/zenodo.24984154)
 
 Circuit Lab is being built to govern first-silicon bring-up plans, instrument calibration certificates, shared laboratory timebase associations, high-voltage galvanic probe isolation and calibrated bench measurement captures — operating deterministically without AI while keeping every physical bench action strictly human-approved. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed bench-measurement runner, timebase synchroniser, calibration verifier or qualified record schema.
 
@@ -88,7 +89,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
 ## Licence
