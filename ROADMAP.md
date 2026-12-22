@@ -13,6 +13,7 @@ CIRCUIT-LAB — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -27,12 +28,14 @@ CIRCUIT-LAB — repository foundation
 3. **First-silicon bring-up, shmoo error-parity and witness-handoff adapters** for offline and human-operated bench sessions.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - every physical bench power-on, probing or thermal-stress action;
 - destructive failure-analysis sample quarantine;
 - public activation and release.

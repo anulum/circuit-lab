@@ -31,6 +31,7 @@ Circuit Lab is part of the **SC Neuromorphic Computing Systems** group (SC-NEURO
 </p>
 
 **What does not exist yet:**
+
 - an instrument driver runner, bring-up sequencer or capture recorder;
 - a registered runtime record schema;
 - a self-driving autonomous laboratory bench or connected test instrument.
@@ -62,6 +63,7 @@ Circuit Lab is part of the **SC Neuromorphic Computing Systems** group (SC-NEURO
 **Capability registration and handoffs:** Registers the measurement tool-profile manifest with Circuit Core and connects over registered interfaces to Loop Timing Witness, Sim-Real Witness, Spike Groundtruth, Spike Log, AER Link Witness, Plasticity Witness, Randomness Witness, Reliability Witness, Spike Encoder Characteriser and Neuro Evidence Bench.
 
 **Explicit non-claims and operating boundaries:**
+
 - Because the coordination layer has no physical-effect verification operation today, every physical bench action requires an enrolled person-in-role approval, and an autonomous self-driving laboratory bench is not available today.
 - Every bring-up and measurement workflow runs deterministically without machine learning.
 - Silicon bench captures are immutable evaluation witnesses only — never reinforcement-learning reward signals, and debug captures can never be relabelled as promotion evidence.
@@ -69,6 +71,7 @@ Circuit Lab is part of the **SC Neuromorphic Computing Systems** group (SC-NEURO
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -89,6 +92,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
@@ -122,6 +126,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

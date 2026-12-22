@@ -17,6 +17,7 @@ Physical bench instruments can destroy scarce first-silicon units or create elec
 ## Decision
 
 **What Circuit Lab owns:**
+
 - measurement association;
 - timebase association;
 - measurement request;
@@ -43,6 +44,7 @@ Physical bench instruments can destroy scarce first-silicon units or create elec
 **What it cannot qualify:** unimplemented schemas, solvers, hardware or sign-off verdicts.
 
 **Architectural consequences:**
+
 - Circuit Lab owns calibration certificates, timebase associations, bring-up requests and raw captures;
 - every physical bench action remains strictly human-approved until dedicated physical-effect verification exists;
 - statistical sign-off stays separated in Circuit Acceptance.

@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - bring-up plans and shmoo grids;
 - calibration certificates and timebase logs;
 - raw instrument waveforms and wafer-test summaries.
 
 They grant no authority to:
+
 - actuate a power supply, probe station or thermal chamber without person-in-role approval;
 - admit captures from expired or uncalibrated instruments;
 - use silicon captures as reinforcement-learning rewards or relabel debug runs as acceptance runs;
